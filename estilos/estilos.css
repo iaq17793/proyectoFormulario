@@ -1,0 +1,132 @@
+/* --- 1. Reset y Estilos Generales --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Fundamental en el modelo de caja */
+}
+
+body {
+    background-color: #0d1117; /* Fondo oscuro tipo terminal */
+    color: #e6edf3;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- 2. Encabezado (Header) --- */
+header {
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    background: linear-gradient(90deg, #1f2937, #111827);
+    border-bottom: 2px solid #30363d;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #58a6ff; /* Azul neón */
+    text-shadow: 0 0 10px rgba(88, 166, 255, 0.5);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* --- 3. Modelo de Caja para el Contenido Principal --- */
+main {
+    width: 90%;
+    max-width: 800px;
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    padding: 40px; /* Relleno interior solicitado */
+    margin: 20px 0; /* Margen exterior solicitado */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* --- 4. Estilos del Formulario (Requisito clave) --- */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #8b949e;
+}
+
+input, select {
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    color: white;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #58a6ff;
+    box-shadow: 0 0 8px rgba(88, 166, 255, 0.3);
+}
+
+/* --- 5. Botones y Enlaces --- */
+.boton, button {
+    background-color: #238636; /* Verde alquimia/matriz */
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color 0.3s, transform 0.2s;
+    display: inline-block;
+}
+
+.boton:hover, button:hover {
+    background-color: #2ea043;
+    transform: translateY(-2px);
+}
+
+/* --- 6. Área del Laboratorio (La parte innovadora) --- */
+#mesa-mezclas {
+    width: 100%;
+    height: 300px;
+    background: radial-gradient(circle, #1f2937 0%, #0d1117 100%);
+    border: 2px dashed #58a6ff;
+    margin-top: 20px;
+    position: relative; /* Requisito de posicionamiento */
+    overflow-y: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+/* Criaturas generadas por JS */
+.criatura {
+    transition: all 0.5s ease;
+    box-shadow: 0 0 15px currentColor; /* Brillo neón del color de la criatura */
+    animation: flotar 3s infinite ease-in-out;
+}
+
+@keyframes flotar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* --- 7. Mensajes de Error --- */
+#mensajeError {
+    background-color: rgba(248, 81, 73, 0.1);
+    border-left: 4px solid #f85149;
+    padding: 10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}

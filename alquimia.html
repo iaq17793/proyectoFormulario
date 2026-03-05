@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>El Laboratorio - Alquimia Digital</title>
+    <link rel="stylesheet" href="estilos/estilos.css">
+    <script src="js/alquimia.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Laboratorio de Transmutación</h1>
+        <nav>
+            <a href="index.html" style="color: #58a6ff;">Volver al Inicio</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="controles">
+            <h2>Configurador de Materia</h2>
+            <p>Elige las propiedades para crear una nueva entidad digital:</p>
+            
+            <div class="control-group">
+                <label for="colorInput">Color de la Esencia:</label>
+                <input type="color" id="colorInput" value="#58a6ff">
+            </div>
+
+            <div class="control-group">
+                <label for="rangoTamaño">Tamaño de la Criatura (px):</label>
+                <input type="range" id="rangoTamaño" min="50" max="150" value="80">
+            </div>
+
+            <div class="control-group">
+                <label for="nombreCriatura">Nombre del Ente:</label>
+                <input type="text" id="nombreCriatura" placeholder="Ej. Orbe de Luz">
+            </div>
+
+            <button id="btnTransmutar">Transmutar Elemento</button>
+            <button id="btnLimpiar" style="background-color: #f85149; margin-left: 10px;">Limpiar Mesa</button>
+        </section>
+
+        <hr style="margin: 20px 0; border: 0; border-top: 1px solid #30363d;">
+
+        <section>
+            <h2>Mesa de Mezclas</h2>
+            <div id="mesa-mezclas">
+                <p id="mensajeVacio">La mesa está vacía. Comienza la alquimia...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer style="margin-top: 20px; font-size: 0.8em; color: #8b949e;">
+    <p>Proyecto realizado por José Manuel Buergo</p>
+</footer></p>
+    </footer>
+
+</body>
+</html>
